@@ -1,0 +1,58 @@
+import 'package:eaticket_user_app/app_config.dart';
+import 'package:eaticket_user_app/model/eaticket.dart';
+import 'package:eaticket_user_app/model/menu.dart';
+
+final List<Eaticket> mockEatickets = [
+  const Eaticket(
+    user: AppConfig.mockUserId,
+    mealType: MealType.TO_curry,
+    // title: 'カレー（テイクアウト）',
+    displayTitle: 'カレー（テイクアウト）',
+    size: "M",
+    ticketId: '001',
+    ticketHash: 'abc123',
+    createdAt: '2024-01-15 12:30:00',
+    isUsed: false,
+    price: 350,
+    usedAt: null,
+  ),
+  const Eaticket(
+    mealType: MealType.lunch,
+    // title: 'バラエティランチ',
+    displayTitle: 'バラエティランチ',
+    size: "M",
+    ticketId: '002',
+    ticketHash: 'def456',
+    createdAt: '2024-01-15 12:45:00',
+    user: AppConfig.mockUserId,
+    isUsed: false,
+    price: 470,
+    usedAt: null,
+  ),
+  const Eaticket(
+    mealType: MealType.chinese_men,
+    // title: '中華麺',
+    displayTitle: '中華麺',
+    size: "XL",
+    ticketId: '003',
+    ticketHash: 'ghi789',
+    createdAt: '2024-01-15 13:00:00',
+    user: AppConfig.mockUserId,
+    isUsed: false,
+    price: 370,
+    usedAt: null,
+  ),
+  const Eaticket(
+    mealType: MealType.torikara,
+    // title: 'とりから',
+    displayTitle: 'とりから',
+    size: "M",
+    ticketId: '004',
+    ticketHash: 'jkl012',
+    createdAt: '2024-01-15 13:15:00',
+    user: AppConfig.mockUserId,
+    isUsed: false,
+    price: 420,
+    usedAt: null,
+  ),
+];

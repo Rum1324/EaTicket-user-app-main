@@ -1,0 +1,4 @@
+enum LocationSelection {
+  eatin,
+  takeout,
+}

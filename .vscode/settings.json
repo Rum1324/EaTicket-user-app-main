@@ -1,0 +1,6 @@
+{
+    "iis.configDir": "",
+    "editor.codeActionsOnSave": {
+        "source.fixAll": "explicit"
+    }
+}
